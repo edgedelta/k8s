@@ -132,7 +132,7 @@ spec:
       containers:
         # agent container
         - name: edgedelta-coordinator-agent
-          image: gcr.io/edgedelta/agent:v2.28.0
+          image: gcr.io/edgedelta/agent:v2.29.0
           ports:
             - name: coordinator
               containerPort: 5555
